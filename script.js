@@ -4,7 +4,7 @@
    ========================================================== */
 
 // ---------- Configuration ----------
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "https://mental-health-score-6g8h.onrender.com";
 const REQUEST_TIMEOUT_MS = 20000;
 
 // The backend does not say what range the score is on.
